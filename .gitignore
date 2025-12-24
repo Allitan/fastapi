@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Base de datos local
+*.db
